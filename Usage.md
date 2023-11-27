@@ -1,1 +1,0 @@
-https://github.com/RudyDaniluk/zse-4TPJD-rtd/blob/main/docs/source/api.rst
